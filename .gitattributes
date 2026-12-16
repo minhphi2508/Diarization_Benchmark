@@ -1,0 +1,3 @@
+* text=auto eol=lf
+phase31/datasets.py -text
+phase31/metrics.py -text
